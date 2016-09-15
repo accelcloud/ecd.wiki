@@ -2,30 +2,21 @@ System requirements
 
 PHP 5.6
 
-Modules :
-
-php5-mysql
-
-php-apc
-
-php5-curl
-
-php5-gd
-
-php5-ldap
-
-php5-mysql
+    Modules :
+    php5-mysql
+    php-apc
+    php5-curl
+    php5-gd
+    php5-ldap
+    php5-mysql
 
 
 Mysql Server
 
-cp -rp tmp_template tmp
-
-cp -rp config_template config
-
-cp app/config/config_example1.php.txt  app/config/config.php
-
-cp app/config/database.php.default app/config/database.php
+    cp -rp tmp_template tmp
+    cp -rp config_template config
+    cp app/config/config_example1.php.txt  app/config/config.php
+    cp app/config/database.php.default app/config/database.php
 
 
 Create a mysql user and database
