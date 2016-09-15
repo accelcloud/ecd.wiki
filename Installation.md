@@ -32,10 +32,12 @@ This should populate the database
 
 
 Cronjobs : 
-    0 2,14 * * * /var/www/html/cake/console/cake -app /var/www/html/app/ unregister_all >>/var/log/ecdcron.log
-    */15 * * * * /var/www/html/cake/console/cake -app /var/www/html/app/ send_email >>/var/log/send_email.log
-    0 0 * * * mysql ecd < /var/www/html/app/config/schema/management_report_views.sql >>/var/log/cron-
-management_report_views.log 2>&1
+
+0 2,14 * * * /var/www/html/cake/console/cake -app /var/www/html/app/ unregister_all >>/var/log/ecdcron.log
+
+*/15 * * * * /var/www/html/cake/console/cake -app /var/www/html/app/ send_email >>/var/log/send_email.log
+
+0 0 * * * mysql ecd < /var/www/html/app/config/schema/management_report_views.sql >>/var/log/cron-management_report_views.log 2>&1
 
 
 
