@@ -13,10 +13,11 @@ PHP 5.6 & MySql & Apache
 
 Mysql Server
 
-    cp -rp tmp_template tmp
-    cp -rp config_template config
+    cp -rp app/tmp_template app/tmp
+    cp -rp app/config_template app/config
     cp app/config/config_example1.php.txt  app/config/config.php
     cp app/config/database.php.default app/config/database.php
+    chown -R www-data:www-data app/tmp (or your apache usersid)
 
 Create a mysql user and database, database.php and config.php to reflect your settings. ECD is currently authentication trough an openldap server, in the near future also active directory will be supportedd
 
