@@ -21,13 +21,13 @@ Mysql Server
 
 Create a mysql user and database. ECD is currently authenticating trough an openldap server, in the near future also active directory will be supported.
 
-Edit config.php, add the ldap server values
-   define( 'GROUP_ADMIN', 10021 );  // 10021 is the Posix group id
-   Configure the database.php
-   cd app/config/schema
-   edit load.sh
-   Enter the mysql credentials or create a .my.cnf
-   Run ./load.sh
+1 Edit config.php, add the ldap server values
+2 define( 'GROUP_ADMIN', 10021 );  // 10021 is the Posix group id
+3 Configure the database.php
+4 cd app/config/schema
+5 edit load.sh
+6 Enter the mysql credentials or create a .my.cnf
+7 Run ./load.sh
 
 This should populate the database
 
