@@ -19,7 +19,7 @@ Mysql Server
     cp app/config/database.php.default app/config/database.php
     chown -R www-data:www-data app/tmp (or your apache usersid)
 
-Create a mysql user and database, database.php and config.php to reflect your settings. ECD is currently authenticating trough an openldap server, in the near future also active directory will be supported.
+Create a mysql user and database. ECD is currently authenticating trough an openldap server, in the near future also active directory will be supported.
 
 Edit config.php, add the ldap server values
    define( 'GROUP_ADMIN', 10021 );  // 10021 is the Posix group id
