@@ -13,7 +13,7 @@ PHP 5.6 & MySql & Apache
 
 Mysql Server
 
-    mkdir archive
+    mkdir -p archive
     cp -rp app/tmp_template app/tmp
     cp -rp app/config_template app/config
     cp app/config/config_example1.php.txt  app/config/config.php
