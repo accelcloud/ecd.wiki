@@ -9,4 +9,8 @@ The registration module allows for checking in client into a location. After the
 
 ## Registration
 
-[[https://github.com/accelcloud/ecd/raw/master/app/webroot/screenshots/registratie_002.png|alt=registration]]
+[[https://github.com/accelcloud/ecd/raw/master/app/webroot/screenshots/registratie_003.png|alt=registration]]
+
+## Reporting
+
+[[https://github.com/accelcloud/ecd/raw/master/app/webroot/screenshots/registratie_004.png|alt=registration]]
