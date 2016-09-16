@@ -13,11 +13,12 @@ PHP 5.6 & MySql & Apache
 
 Mysql Server
 
+    mkdir archive
     cp -rp app/tmp_template app/tmp
     cp -rp app/config_template app/config
     cp app/config/config_example1.php.txt  app/config/config.php
     cp app/config/database.php.default app/config/database.php
-    chown -R www-data:www-data app/tmp (or your apache usersid)
+    chown -R www-data:www-data app/tmp archive    (or your apache usersid)
 
 Create a mysql user and database. ECD is currently authenticating trough an openldap server, in the near future also active directory will be supported.
 
