@@ -10,8 +10,7 @@ PHP 5.6 & MySql & Apache
     php5-ldap
     php5-mysql
 
-
-Mysql Server
+Implement following changes on the file system :
 
     mkdir -p archive
     cp -rp app/tmp_template app/tmp
